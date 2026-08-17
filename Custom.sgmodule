@@ -6,6 +6,9 @@
 [MITM]
 client-source-address = -192.168.0.102,-192.168.0.103,-192.168.0.114,0.0.0.0/0
 [Rule]
-DOMAIN-SUFFIX,ping0.cc,Proxies
+DOMAIN,cdn.usefathom.com,US
+DOMAIN-SUFFIX,anthropic.com,US
+DOMAIN-SUFFIX,claude.ai,US
+DOMAIN-SUFFIX,claude.com,US
 DOMAIN-SUFFIX,nikke-kr.com,Proxies
 
