@@ -6,9 +6,18 @@
 [MITM]
 client-source-address = -192.168.0.102,-192.168.0.103,-192.168.0.114,0.0.0.0/0
 [Rule]
-DOMAIN,cdn.usefathom.com,US
-DOMAIN-SUFFIX,anthropic.com,US
+DOMAIN-SUFFIX,clau.de,US
 DOMAIN-SUFFIX,claude.ai,US
 DOMAIN-SUFFIX,claude.com,US
+DOMAIN-SUFFIX,claude.site,US
+DOMAIN-SUFFIX,anthropic.com,US
+DOMAIN-SUFFIX,api.anthropic.com,US
+DOMAIN-SUFFIX,anthropicusercontent.com,US
+PROCESS-NAME,Claude,US
+PROCESS-NAME,"Claude Helper",US
+PROCESS-NAME,"Claude Helper (Plugin)",US
+DOMAIN-KEYWORD,anthropic,US
+DOMAIN-KEYWORD,claude,US
+DOMAIN-KEYWORD,clau,US
 DOMAIN-SUFFIX,nikke-kr.com,Proxies
 
